@@ -3,121 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>In Loo — Privacy Policy</title>
+<title>Privacy policy | In Loo</title>
+<meta name="description" content="What In Loo collects, why, who can see it, and how to have it deleted.">
+<meta name="color-scheme" content="light dark">
 <style>
-  :root { --ink: #182826; --muted: #5C6E6B; --accent: #0F7B84; --hairline: #E3E9E8; }
-  body { margin: 0; background: #F7F9F9; color: var(--ink);
-         font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 48px 24px 96px; }
-  h1 { font-size: 28px; letter-spacing: -.02em; margin: 4px 0 4px; }
-  h2 { font-size: 19px; letter-spacing: -.01em; margin: 36px 0 8px; }
-  .date { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 12px;
-          letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
-  p, li { max-width: 68ch; }
-  strong { font-weight: 650; }
-  .notice { border: 1px solid var(--hairline); border-left: 3px solid var(--accent);
-            background: #fff; padding: 12px 16px; border-radius: 0 6px 6px 0; }
-  a { color: var(--accent); }
-  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--hairline);
-           color: var(--muted); font-size: 13px; }
+  :root { --page: #fff; --ink: #000; --quiet: #5c5c61; --line: #d1d1d6; --link: #005ac2; }
+  @media (prefers-color-scheme: dark) {
+    :root { --page: #000; --ink: #fff; --quiet: #a1a1a8; --line: #38383a; --link: #8ab8ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink);
+         font: 1.0625rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.25rem 1.25rem 4rem; }
+  header { background: #005ac2; color: #fff; border-radius: 20px; padding: 6px; margin-bottom: 1.5rem; }
+  header div { border: 2.5px solid #fff; border-radius: 14px; padding: 2.75rem 1.25rem 1.1rem; }
+  h1, h2, h3 { font-family: "DIN Alternate", "Bahnschrift", system-ui, sans-serif; font-weight: 700;
+               line-height: 1.2; text-wrap: balance; }
+  h1 { font-size: 2.1rem; margin: 0; }
+  header p { margin: .3rem 0 0; }
+  h2 { font-size: 1.5rem; margin: 2.6rem 0 .5rem; }
+  h3 { font-size: 1.15rem; margin: 1.6rem 0 .3rem; }
+  p, ul { margin: 0 0 .9rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: .45rem; }
+  a { color: var(--link); text-underline-offset: .15em; }
+  a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+  footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; }
+  footer a, footer span { display: inline-block; padding: .6rem 1.4rem .6rem 0; }
+  footer span { color: var(--quiet); }
 </style>
 </head>
 <body>
 <main>
-  <span class="date">Effective July 2, 2026</span>
-  <h1>In Loo — Privacy Policy</h1>
-  <p>In Loo (&ldquo;the app&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) is a mobile app for finding and
-  sharing public restrooms. This policy explains what information the app collects, how it is used,
-  and the choices you have. It applies to the In Loo app on iOS and Android.</p>
-
-  <h2>What we collect</h2>
-  <p><strong>Account information.</strong> When you create an account we collect your email address
-  (email sign-up) or phone number (SMS sign-up), plus the profile you choose to create: username,
-  display name, bio, and avatar photo.</p>
-  <p><strong>Content you post.</strong> Restroom listings you publish — including their precise map
-  coordinates, title, description, floor, accessibility details, and photos — as well as check-ins
-  (&ldquo;visits&rdquo;), notes, and reports you submit about other listings.</p>
-  <p><strong>Location.</strong> With your permission, the app uses your device&rsquo;s precise
-  location <em>while you are using it</em> to center the map, show nearby restrooms, and pin new
-  listings. Your location is <strong>not stored</strong> while you browse. It <strong>is
-  stored</strong> when you choose to publish a listing (the listing&rsquo;s coordinates) or check in
-  at a restroom (a timestamped visit record). The app never collects location in the background.</p>
-  <p><strong>Social graph.</strong> Who you follow, your followers, and your close-friends list.</p>
-  <p><strong>What we do not collect:</strong> contacts, advertising identifiers, health or financial
-  data, browsing history, or background location. The app contains no advertising and, at the time
-  of writing, no third-party analytics or tracking SDKs. We do not use your data to track you across
-  other apps or websites.</p>
-
-  <h2>How we use your information</h2>
-  <ul>
-    <li>Provide the app: accounts, the restroom map, listings, check-ins, follows.</li>
-    <li>Show your public profile and content to other users (see below).</li>
-    <li>Moderate reported content and enforce our rules.</li>
-    <li>Respond to support requests.</li>
-    <li>Comply with legal obligations.</li>
-  </ul>
-  <p>We do not sell your personal information, and we do not share it with third parties for their
-  own marketing.</p>
-
-  <h2>Public content — please read</h2>
-  <p class="notice">In Loo is a public map. <strong>Listings you publish (including their photos and
-  exact coordinates), your profile (username, display name, bio, avatar), and your posts are visible
-  to other users of the app.</strong> Setting your account to private limits who can see your
-  activity, such as your check-in history, but listings you publish on the map remain public. Do not
-  publish a location or photo you are not comfortable sharing publicly — in particular, do not
-  create listings at private homes.</p>
-  <p>Photos are re-encoded on upload, which removes embedded camera metadata such as GPS EXIF
-  tags.</p>
-
-  <h2>Who processes your data</h2>
-  <p>We use service providers (&ldquo;processors&rdquo;) to run the app:</p>
-  <ul>
-    <li><strong>Supabase</strong> — database, authentication, and file storage. Data is hosted on
-    Supabase infrastructure in the United States.</li>
-    <li><strong>Google</strong> — the Google Maps SDK renders the map and receives the coordinates
-    needed to do so; on-device geocoding services convert between addresses and coordinates.</li>
-  </ul>
-  <p>These providers process data on our behalf and under contract. We may also disclose information
-  if required by law, or to protect the safety of users.</p>
-  <p>If you use the app from outside the United States, your information is transferred to and
-  stored in the United States.</p>
-
-  <h2>Retention and deletion</h2>
-  <p>Your data is kept while your account exists. When your account is deleted, your profile,
-  listings, photos, check-ins, follows, and reports are deleted with it.</p>
-  <p>To delete your account or request a copy of your data, email
-  <a href="mailto:support@inloo.app">support@inloo.app</a> from the address associated with your
-  account (or include your username). We aim to complete deletion and export requests within 30 days
-  (GDPR) / 45 days (CCPA). An in-app account-deletion option is being added; until then the email
-  channel above is the deletion path.</p>
-
-  <h2>Your rights</h2>
-  <p>Depending on where you live (including under the GDPR and the CCPA), you may have the right to
-  access, correct, export, or delete your personal information, and the right not to be
-  discriminated against for exercising those rights. Use the contact below; we will verify the
-  request against your account before acting on it.</p>
-
-  <h2>Security</h2>
-  <p>Traffic between the app and our servers is encrypted in transit (TLS). Database access is
-  controlled with row-level security so users can only modify their own data. No system is perfectly
-  secure; if a breach affecting your data occurs we will notify you as required by law.</p>
-
-  <h2>Children</h2>
-  <p>In Loo is not directed at children. You must be at least 13 years old (16 in the European
-  Union, unless a parent or guardian consents) to use the app. If we learn that a younger child has
-  created an account, we will delete it.</p>
-
-  <h2>Changes to this policy</h2>
-  <p>We may update this policy as the app evolves. Material changes will be announced in the app,
-  and the effective date above will change. Continued use of the app after a change means you accept
-  the updated policy.</p>
-
-  <h2>Contact</h2>
-  <p>Questions, data requests, or complaints:
-  <a href="mailto:support@inloo.app">support@inloo.app</a></p>
-
-  <footer>In Loo — privacy policy, effective July 2, 2026. See also the
-  <a href="./terms.html">terms of service</a>.</footer>
+<header><div>
+<h1>Privacy policy</h1>
+<p>Effective December 22, 2026</p>
+</div></header>
+<p>In Loo is an iPhone app for finding and sharing public restrooms. This policy says what the app collects, why, who can see it, and how to have it deleted. “We” means the person who runs In Loo. You can reach us at <a href="mailto:support@inloo.app">support@inloo.app</a>.</p>
+<h2>In short</h2>
+<ul>
+<li>You can look at the map without an account.</li>
+<li>Restrooms you add are public. Everyone can see them, with or without an account.</li>
+<li>There are no ads and no tracking, and we never sell information about you.</li>
+<li>You can delete your account, and everything in it, inside the app.</li>
+</ul>
+<h2>What we collect</h2>
+<h3>When you use the app without an account</h3>
+<p>The app asks our server for the restrooms in the part of the map you are looking at. We don’t store which part that was. Like any website, our hosting provider keeps a log of requests for a short time, and that log includes your IP address.</p>
+<h3>When you sign in</h3>
+<ul>
+<li><strong>From Apple:</strong> an account number, your email address (or the relay address Apple makes for you if you hide it) and, the first time, your name. We use the name to suggest a display name. You can change it or leave it out.</li>
+<li><strong>Your profile:</strong> a username and, if you add them, a display name, a short bio and a picture.</li>
+<li><strong>Sign-in records:</strong> when you signed in and from which IP address. They help us keep accounts safe.</li>
+</ul>
+<h3>When you add or do something</h3>
+<ul>
+<li><strong>Restrooms you add:</strong> the exact spot on the map, name, address, floor, who can use it, opening hours, accessibility, your rating, your notes and a photo.</li>
+<li><strong>Check-ins:</strong> which restroom and when.</li>
+<li><strong>People:</strong> who you follow, who follows you, open follow requests, and who you have blocked.</li>
+<li><strong>Reports:</strong> what you report to us and why.</li>
+</ul>
+<h3>Location</h3>
+<p>If you allow it, the app uses your iPhone’s location while the app is open, to show restrooms near you and to suggest the spot for a restroom you add. We don’t store where you are. We store the spot of a restroom you add, because that is what the map shows. Your iPhone remembers which part of the map you looked at last, so that it opens there again; that never leaves your iPhone. The app never uses your location in the background, and you can use it without sharing your location at all.</p>
+<h3>Photos</h3>
+<p>The app only gets the photo you pick or take. Before it leaves your iPhone, the app removes the information hidden in it, such as where and when it was taken.</p>
+<h3>What we don’t collect</h3>
+<p>Your contacts, an advertising identifier, health or payment information, your browsing history, or your location in the background.</p>
+<h2>Who can see what</h2>
+<ul>
+<li><strong>Everyone, with or without an account:</strong> the restrooms you add, with their photo, and how many check-ins a restroom has in total.</li>
+<li><strong>Everyone who is signed in:</strong> your username, display name, bio and picture, who follows you and who you follow, and which restrooms you added.</li>
+<li><strong>Your check-ins:</strong> everyone who is signed in. If you turn on Private account, only the followers you have accepted.</li>
+<li><strong>Only you and us:</strong> your email address, your sign-in records, who you blocked, and the reports you sent.</li>
+</ul>
+<p>Please don’t add a restroom in a private home, and don’t share a photo or a place that you want to keep to yourself.</p>
+<h2>What we use it for</h2>
+<p>To run the app, to show what you share to the people described above, to act on reports and keep the app safe, to answer you when you write to us, and to do what the law requires. Nothing else.</p>
+<p>If you live in the European Union or the United Kingdom, the law asks us to name our grounds. We use your account and what you post because we need them to run the app for you. We use your location and photos because you allowed it, which you can take back in the iPhone’s Settings. We use sign-in records and reports because we have a legitimate interest in keeping the app and its users safe.</p>
+<h2>Who helps us run the app</h2>
+<ul>
+<li><strong>Supabase</strong> stores the accounts, the restrooms and the photos, in the United States.</li>
+<li><strong>Google</strong> draws the map. Its map software receives the part of the map you look at and, for itself, collects a device identifier, how the map is used, and crash and performance data. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</li>
+<li><strong>Apple</strong> signs you in, and finds the address for a spot on the map or the spot for a place you search for. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</li>
+</ul>
+<p>We don’t give your information to anyone else, except when the law requires it or when it is needed to protect someone’s safety.</p>
+<h2>How long we keep it</h2>
+<p>Until you delete it. In the app you can delete a restroom you added from its page, and a single check-in from your profile.</p>
+<p>When you delete your account, your profile, the restrooms you added, their photos, your check-ins, follows, blocks and reports are deleted right away. Our hosting provider’s logs and backups can hold a copy for a short time longer, until they are overwritten.</p>
+<h2>Delete your account</h2>
+<p>In the app, open Profile, tap the gear, and choose Delete account. If you can’t get into the app, write to <a href="mailto:support@inloo.app">support@inloo.app</a> and we will delete it for you within 30 days.</p>
+<h2>Your rights</h2>
+<p>You can see and correct your information in the app. If you want a copy of it, or have a question or a complaint, write to us. We answer within 30 days, and may first ask you to show that the account is yours. Depending on where you live you can have more rights, such as objecting to how we use your information or complaining to your data protection authority. We never treat you differently for using them.</p>
+<h2>Children</h2>
+<p>You must be at least 13 to use In Loo, or 16 in the European Union unless a parent or guardian agrees. If we learn that a younger child has an account, we delete it.</p>
+<h2>Safety of your information</h2>
+<p>Traffic between the app and our servers is encrypted, and rules in our database make sure that people can only change their own information. No system is perfect. If something happens to your information, we will tell you as the law requires.</p>
+<h2>Changes</h2>
+<p>When we change this policy we publish the new version here and change the date at the top. We announce important changes in the app.</p>
+<h2>Contact</h2>
+<p><a href="mailto:support@inloo.app">support@inloo.app</a></p>
+<footer>
+<span>Privacy policy</span>
+<a href="terms.html">Terms of service</a>
+<a href="support.html">Support</a>
+</footer>
 </main>
 </body>
 </html>
