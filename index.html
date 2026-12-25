@@ -49,7 +49,7 @@
 </ul>
 <h2>What we collect</h2>
 <h3>When you look at the map, with or without an account</h3>
-<p>The app asks our server for the restrooms in the part of the map you are looking at. We don’t keep a record of that ourselves. Like any website, our hosting provider keeps a log of requests for a short time. It includes your IP address and what was asked for, such as the part of the map or a name you searched for. If you have an account, it also includes your account number and, when you sign in or out, your email address and name.</p>
+<p>The app asks our server for the restrooms in the part of the map you are looking at. We don’t keep a record of that ourselves. But Supabase, the company that runs our server, keeps a log of requests for a short time, as is usual on the internet. It includes your IP address and what was asked for, such as the part of the map or a name you searched for. If you have an account, it also includes your account number and, when you sign in or out, your email address and name.</p>
 <h3>When you sign in</h3>
 <ul>
 <li><strong>From Apple:</strong> an account number, your email address (or the relay address Apple makes for you if you hide it) and, the first time, your name. We use the name to suggest a display name, which you can change or leave out. The name from Apple stays with your account until you delete it.</li>
@@ -67,8 +67,9 @@
 <p>If you allow it, the app uses your iPhone’s location while the app is open, to show restrooms near you and to suggest the spot for a restroom you add. Your location itself is not sent to us. Our server only learns which part of the map you look at, as described above. When you open Add, the app sends the spot to Apple to find its address. We store the spot of a restroom you add, because that is what the map shows. Your iPhone remembers where you left the map, so that it can open there again when it doesn’t know where you are, and that note stays on your iPhone. The app never uses your location in the background, and you can use it without sharing your location at all.</p>
 <h3>Photos</h3>
 <p>The app only gets the photo you pick or take. Before it leaves your iPhone, the app removes the information hidden in it, such as where and when it was taken.</p>
+<p>A photo of a restroom must not show people. So before you can use one, your iPhone looks for bodies and faces in it. It only finds out whether somebody is there, not who. This happens on your iPhone, and nothing about it is kept or sent to us.</p>
 <h3>What we don’t collect</h3>
-<p>Your iPhone’s address book, an advertising identifier, health or payment information, your browsing history, or your location in the background.</p>
+<p>The contacts in your iPhone, the number your iPhone has for ads, anything about your health or your payments, which websites you visit, or where you are while you are not using the app.</p>
 <h2>Who can see what</h2>
 <ul>
 <li><strong>Everyone, with or without an account:</strong> the restrooms you add, with their photo and when you added them, and how many check-ins a restroom has in total.</li>
@@ -83,20 +84,24 @@
 <p>If you live in the European Union or the United Kingdom, the law asks us to name our grounds. We use your account and what you post because we need them to run the app for you. We use your location and photos because you allowed it, which you can take back in the iPhone’s Settings. We use sign-in records and reports because we have a legitimate interest in keeping the app and its users safe.</p>
 <h2>Who helps us run the app</h2>
 <ul>
-<li><strong>Supabase</strong> stores the accounts, the restrooms and the photos, in the United States.</li>
-<li><strong>Google</strong> draws the map. Its map software receives the part of the map you look at and, for itself, collects a device identifier, how the map is used, crash and performance data, and other technical data. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</li>
-<li><strong>Apple</strong> signs you in, and finds the address for a spot on the map or the spot for a place you search for. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</li>
+<li><strong>Supabase</strong> runs our server. It stores the accounts, the restrooms and the photos, in the United States.</li>
+<li><strong>Google</strong> draws the map. Google gets your IP address and the part of the map you look at. Its map software also collects data for Google: a number that stands for your device, how the map is used, when it crashes or is slow, and other technical data. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</li>
+<li><strong>Apple</strong> signs you in. It also finds the address for a spot on the map, and the spot for a place you search for. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</li>
 </ul>
+<p>All three must give your information the same or equal protection as this policy in two ways: they have to keep it safe, and they may not sell it. Supabase has agreed to that in its contract with us. Google and Apple promise it in their own privacy policies.</p>
+<p>Google and Apple also use this information for themselves, for example to make their services better. Their policies say how, and they decide how long they keep it. Deleting your In Loo account doesn’t delete it there.</p>
+<p>This policy, the terms and the support page are on GitHub. For security, GitHub records the IP address of everyone who opens them.</p>
 <p>We don’t give your information to anyone else, except when the law requires it or when it is needed to protect someone’s safety.</p>
 <h2>How long we keep it</h2>
 <p>Until you delete it. In the app you can delete a restroom you added from its page, and a single check-in from your profile.</p>
-<p>When you delete your account, your profile, the restrooms you added, their photos, your check-ins, follows, blocks and reports are deleted right away. Our hosting provider’s logs and backups can hold a copy for a short time longer, until they are overwritten.</p>
+<p>When you delete your account, your profile, the restrooms you added, their photos, your check-ins, follows, blocks and reports are deleted right away. Supabase’s logs and backups can hold a copy for a short time longer, until they are overwritten.</p>
 <h2>Delete your account</h2>
 <p>In the app, open Profile, tap the gear, and choose Delete account. If you can’t get into the app, write to <a href="mailto:support@inloo.app">support@inloo.app</a> with your username. We first ask at the email address of the account whether it is yours, and then delete it for you within 30 days.</p>
 <h2>Your rights</h2>
 <p>You can change your profile in the app, and delete a restroom or a check-in there. If you want something else corrected, want a copy of your information, or have a question or a complaint, write to us. We answer within 30 days, and may first ask you to show that the account is yours. Depending on where you live you can have more rights, such as objecting to how we use your information or complaining to your data protection authority. We never treat you differently for using them.</p>
 <h2>Children</h2>
 <p>You must be at least 13 to use In Loo, or 16 in the European Union unless a parent or guardian agrees. If we learn that a younger child has an account, we delete it.</p>
+<p>In some places the law wants apps to ask how old people are. There, the app asks your iPhone for your age range, if your iPhone can give it. The app gets a range, never your birthday, and only checks whether you are at least 13. If you are not, it stays closed, and you can delete your account right there. The app doesn’t store the answer or send it to anyone. It only remembers when it doesn’t have to ask again.</p>
 <h2>Safety of your information</h2>
 <p>Traffic between the app and our servers is encrypted, and rules in our database make sure that people can only change their own information. No system is perfect. If something happens to your information, we will tell you as the law requires.</p>
 <h2>Changes</h2>
